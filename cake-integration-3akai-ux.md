@@ -1,4 +1,6 @@
-`3akai-ux` changes to allow PWA `cake-integration`:
+`3akai-ux` changes to allow PWA / client-side apps. This should be turned into a `cake-integration` branch.
+
+After pasting, restart nginx: `dc stop oae-nginx ; dc rm -f oae-nginx ; dc up -d oae-nginx ; dc logs -f oae-nginx ` (dc is an alias of `docker-compose`)
 
 ```
 user                    root nogroup;
