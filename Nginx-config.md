@@ -9,5 +9,5 @@ docker exec -it oae service nginx restart
 
 ## Instructions on how to reload nginx using the old configuration
 
-1. Stop container
+1. Stop container (Ctrl+C works)
 2. Start container again: `docker run --rm -it -P --network host --name=oae oaeproject/oae-demo:latest`
