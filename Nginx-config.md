@@ -3,6 +3,8 @@ This is the nginx config it takes for Cake to work with Hilary: https://gist.git
 ## Instructions on how to reload nginx using the new cake-ready configuration
 ```bash
 wget https://gist.githubusercontent.com/brecke/b287c56072dca7ab8bf8162fa5f2995b/raw/6b6999ad008683354cbbc517344ddb197140ec38/nginx.conf
+# Let's edit the IP address
+sed -i 's/192.168.0.148/localhost/g' nginx.conf
 docker cp ./nginx.conf oae:/home/node/Hilary/3akai-ux/nginx/nginx.conf
 docker exec -it oae service nginx restart
 ```
