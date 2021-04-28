@@ -4,10 +4,7 @@ This is the nginx config it takes for Cake to work with Hilary: https://gist.git
 ```bash
 wget https://gist.githubusercontent.com/brecke/b287c56072dca7ab8bf8162fa5f2995b/raw/6b6999ad008683354cbbc517344ddb197140ec38/nginx.conf
 docker cp ./nginx.conf oae:/home/node/Hilary/3akai-ux/nginx/nginx.conf
-docker exec -it oae /bin/bash
-  # as root$ inside the container
-  service nginx restart
-  exit
+docker exec -it oae service nginx restart
 ```
 
 ## Instructions on how to reload nginx using the old configuration
