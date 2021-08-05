@@ -31,7 +31,7 @@ docker exec -it oae service nginx restart
 ### Download the `old` configuration and edit it
 
 ```bash
-wget https://raw.githubusercontent.com/oaeproject/3akai-ux/8eb6012008f684fb80c3f8db24cad8c52d9cc6d7/nginx/nginx.docker.conf -O nginx.old.conf
+wget https://raw.githubusercontent.com/oaeproject/3akai-ux/master/nginx/nginx.docker.conf -O nginx.old.conf
 sed -i 's/host.docker.internal/localhost/g'                       nginx.old.conf
 sed -i 's/oae-etherpad/localhost/g'                               nginx.old.conf
 sed -i 's/oae-ethercalc/localhost/g'                              nginx.old.conf
