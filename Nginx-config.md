@@ -11,7 +11,7 @@ First: start container with `docker run --rm -it -P --network host --name=oae oa
 wget https://gist.githubusercontent.com/brecke/b287c56072dca7ab8bf8162fa5f2995b/raw/6b6999ad008683354cbbc517344ddb197140ec38/nginx.conf -O nginx.new.conf
 
 # Let's edit the IP address
-sed -i 's/192.168.0.148/localhost/g' nginx.new.conf
+sed -i 's/host.docker.internal/localhost/g' nginx.new.conf
 ```
 
 ### Copy to container and reload
@@ -32,7 +32,7 @@ docker exec -it oae service nginx restart
 
 ```bash
 wget https://raw.githubusercontent.com/oaeproject/3akai-ux/8eb6012008f684fb80c3f8db24cad8c52d9cc6d7/nginx/nginx.docker.conf -O nginx.old.conf
-sed -i 's/192\.168\.3\.148/localhost/g'                           nginx.old.conf
+sed -i 's/host.docker.internal/localhost/g'                       nginx.old.conf
 sed -i 's/oae-etherpad/localhost/g'                               nginx.old.conf
 sed -i 's/oae-ethercalc/localhost/g'                              nginx.old.conf
 sed -i 's/\/usr\/src\//\/home\/node\//g'                          nginx.old.conf
