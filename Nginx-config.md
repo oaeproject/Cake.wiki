@@ -33,8 +33,6 @@ docker exec -it oae service nginx restart
 ```bash
 wget https://raw.githubusercontent.com/oaeproject/3akai-ux/master/nginx/nginx.docker.conf -O nginx.old.conf
 sed -i 's/host.docker.internal/localhost/g'                       nginx.old.conf
-sed -i 's/host.docker.internal/localhost/g'                       nginx.old.conf
-sed -i 's/host.docker.internal/localhost/g'                       nginx.old.conf
 sed -i 's/\/usr\/src\//\/home\/node\//g'                          nginx.old.conf
 sed -i 's/\/usr\/share\/files/\/home\/node\/Hilary\/tmp\/files/g' nginx.old.conf
 ```
