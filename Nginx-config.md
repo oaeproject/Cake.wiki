@@ -8,7 +8,7 @@ First: start container with `docker run --rm -it -P --network host --name=oae gh
 
 ```bash
 # First, download the template configuration
-wget https://gist.githubusercontent.com/brecke/b287c56072dca7ab8bf8162fa5f2995b/raw/6b6999ad008683354cbbc517344ddb197140ec38/nginx.conf -O nginx.new.conf
+wget https://gist.githubusercontent.com/brecke/b287c56072dca7ab8bf8162fa5f2995b/raw/be87e6d44df1f407f0f108362028e3d4e276ca42/nginx.conf -O nginx.new.conf
 
 # Let's edit the IP address
 sed -i 's/host.docker.internal/localhost/g' nginx.new.conf
