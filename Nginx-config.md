@@ -11,7 +11,9 @@ First: start container with `docker run --rm -it -P --network host --name=oae gh
 wget https://gist.githubusercontent.com/brecke/b287c56072dca7ab8bf8162fa5f2995b/raw/be87e6d44df1f407f0f108362028e3d4e276ca42/nginx.conf -O nginx.new.conf
 
 # Let's edit the IP address
-sed -i 's/host.docker.internal/localhost/g' nginx.new.conf
+sed -i 's/host.docker.internal/localhost/g'                       nginx.new.conf
+sed -i 's/\/usr\/src\//\/home\/node\//g'                          nginx.new.conf
+sed -i 's/\/usr\/share\/files/\/home\/node\/Hilary\/tmp\/files/g' nginx.new.conf
 ```
 
 ### Copy to container and reload
