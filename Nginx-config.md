@@ -1,6 +1,6 @@
 This is the nginx config it takes for Cake to work with Hilary: https://gist.github.com/brecke/b287c56072dca7ab8bf8162fa5f2995b
 
-First: start container with `docker run --rm -it -P --network host --name=oae oaeproject/oae-demo:latest`
+First: start container with `docker run --rm -it -P --network host --name=oae ghcr.io/oaeproject/oae-demo:master`
 
 ## Instructions on how to reload nginx using the new cake-ready configuration
 
