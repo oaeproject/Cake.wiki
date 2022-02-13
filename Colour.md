@@ -1,4 +1,4 @@
-# Colour
+# Overview
 
 The OAE colour system helps you set the foundations to create harmonious interfaces. To ensure accessibility guidelines are followed, text must be legible at all times and important elements should stand out.
 
