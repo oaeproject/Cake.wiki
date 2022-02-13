@@ -3,7 +3,7 @@ Welcome to the Cake wiki!
 
 ### Design System
 * Basics
-  * [Colour](Basics:-Colour)
+  * [Colour](Colour)
   * Typography
   * Iconography 
   * Illustrations
