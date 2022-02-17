@@ -148,6 +148,8 @@ Add auth options for development purposes.
 
 
 ## Access the new OAE
-Reload nginx to the new configuration, then start the frontend with `npm run` and open `http://guest.oae.com`.
+* Reload nginx to the new configuration..
+* .. then start the frontend with `npm run` 
+* .. and open `http://guest.oae.com`
 
-In this stage of development, if you want to navigate to other pages you'll need to add `/{page}` to the link. For example, to open the dashboard, the anchor would be `http://guest.oae.com/dashboard`.
+During this stage of development, if you want to navigate to other pages you'll need to add `/{page}` to the link. For example, to open the dashboard, the anchor would be `http://guest.oae.com/dashboard`.
