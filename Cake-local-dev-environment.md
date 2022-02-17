@@ -20,6 +20,9 @@ If you're using [Visual Studio Code](https://code.visualstudio.com/) we recommen
 (The official [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) extension is included in [Svelte for VS Code](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode))
 
 ### Download the latest version of Cake
+
+Fork and download the most recent master version of Cake [here](https://github.com/oaeproject/Cake). Then, open the project folder and a terminal (cmd or in your IDE) to do the following:
+
 * Install the dependencies...
 
 ```bash
