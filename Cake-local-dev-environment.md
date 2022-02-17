@@ -1,6 +1,8 @@
 ## Initial setup
 
-Before working on the new frontend, you will need a few essentials to get started.
+`Warning: The new OAE frontend is a local development instance. It is not ready for production.`
+
+Before working on the new frontend, you will need a few essentials to get started. 
 
 Bugs and other issues can be reported in our [issue tracker](https://github.com/oaeproject/Cake/issues) and we're always available to help in our [discord channel](https://discord.gg/CcNnbGk).
 
@@ -63,14 +65,15 @@ echo "127.0.0.1 admin.oae.com" > /etc/hosts
 echo "127.0.0.1 guest.oae.com" > /etc/hosts
 ```
 
-As soon as the container boots, you may go to admin.oae.com (admin interface) or guest.oae.com (test tenant).
-
-
 ### Run docker
 
 First: start container with `docker run --rm -it -P --network host --name=oae ghcr.io/oaeproject/oae-demo:master`
 
 ## Instructions on how to reload nginx using the new cake-ready configuration
+
+As soon as the container boots, you may go to admin.oae.com (admin interface) or guest.oae.com (test tenant).
+
+For now, open a new window 
 
 ### Download the `new` configuration and edit it
 
@@ -122,9 +125,9 @@ The OAE frontend should be communicating with the backend at this stage.
 
 The next step is to switch to the old nginx configuration and open `http://admin.oae.com` on your browser. 
 
-(image)
+![Firefox_Screenshot_2022-02-17T15-54-07 414Z](https://user-images.githubusercontent.com/9168624/154522250-d2193c16-b510-4fdc-a3eb-afdb055de57a.png)
 
-For testing purposes, use the user/password combo `admin`.
+For testing purposes, use the user/password combo `administrator`.
 
 ### Create/Edit testing guest user
 
@@ -132,7 +135,7 @@ Create a new testing guest tenant (as shown in the image below) to browse the ne
 
 (image)
 
-Click on the link and go to the old OAE inerface. If the following shows, you're going on the right track.
+Click on the link and go to the old OAE interface. If the following shows, you're going on the right track.
 
 (image)
 
