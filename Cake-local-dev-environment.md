@@ -159,6 +159,8 @@ If the following shows, you're going on the right track.
 
 ![Firefox_Screenshot_2022-02-17T15-56-28 125Z](https://user-images.githubusercontent.com/9168624/154573212-c854428d-48c6-4ee8-a365-b3aa7759fdb7.png)
 
+Now you can add activities to the news feed to use in the new interface.
+
 ### (Optional) Change logo/add auth options
 
 Edit the guest tenant logo by clicking `Skinning` on the left side menu. Careful: the only accepted file extensions are `.png` and `.jpg`.
