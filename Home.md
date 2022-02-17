@@ -1,5 +1,5 @@
 Welcome to the Cake wiki!
-- [Cake integration changes for nginx](nginx-config)
+- [How to install and configure Cake (step-by-step)](Cake-full-config)
 
 ### Design System
 * Basics
