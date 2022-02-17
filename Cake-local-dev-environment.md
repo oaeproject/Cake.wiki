@@ -87,7 +87,7 @@ First: start container with `docker run --rm -it -P --network host --name=oae gh
 
 As soon as the container boots, open a new terminal in your project folder (or one level before, as in the previous image) to download `nginx.new.conf` and `nginx.old.conf` as in the examples below. 
 
-To access the new interface in full, you will first need to create a guest user in the admin area (`admin.oae.com`) before reloading the test tenant (`guest.oae.com`). 
+To access the new interface in full, you will first need to create a guest user in the admin area (`admin.oae.com`) with the old oae interface `nginx.old.conf` before reloading the test tenant (`guest.oae.com`) with `nginx.new.conf`. 
 
 
 ### Download the `new` configuration and edit it
