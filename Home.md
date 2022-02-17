@@ -1,5 +1,5 @@
 Welcome to the Cake wiki!
-- [How to install and configure Cake (step-by-step)](Cake-full-config)
+- [How to install and configure Cake (step-by-step)](Cake-local-dev-environment)
 
 ### Design System
 * Basics
