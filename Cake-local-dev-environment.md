@@ -6,6 +6,17 @@ Before working on the new frontend, you will need a few essentials to get starte
 
 Bugs and other issues can be reported in our [issue tracker](https://github.com/oaeproject/Cake/issues) and we're always available to help in our [discord channel](https://discord.gg/CcNnbGk).
 
+### Main Requirements
+
+* [Node.js](https://nodejs.org/en/)
+* [NPM](https://www.npmjs.com/)
+* [Git](https://git-scm.com/)
+* [Docker](https://docs.docker.com/engine/installation/)
+* [Docker Compose](https://docs.docker.com/engine/reference/commandline/compose/)
+* IDE of your choice
+
+***
+
 ### Choose an IDE
 
 If you're using [Visual Studio Code](https://code.visualstudio.com/) we recommend installing the official extension [Svelte for VS Code](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode) along with several others:
@@ -35,7 +46,7 @@ npm install
 npm run dev
 ```
 
-This will help you check if the frontend is displaying the project homepage. At this stage it won't be possible to access other pages since we still haven't made a connection with the backend.
+This will help you check if the frontend is displaying the project homepage at `http://0.0.0.0:5000/`. At this stage it won't be possible to access other pages since we still haven't made a connection with the backend.
 
 ###  Setup Docker
 The recommended way to install docker is to follow the official guide at https://docs.docker.com/engine/installation/. Make sure you have `docker` version `>= 17.x` and `docker-compose` version `>= 1.6.0` before you proceed to cloning the repos. Check your versions by running the following commands:
@@ -74,7 +85,9 @@ First: start container with `docker run --rm -it -P --network host --name=oae gh
 
 ## How to reload nginx using the new cake-ready configuration
 
-As soon as the container boots, open a new window to download `nginx.new.conf` and `nginx.old.conf` as in the examples below. To access the new interface in full, you will first need to create a guest user in the admin area (`admin.oae.com`) before reloading the test tenant (`guest.oae.com`). 
+As soon as the container boots, open a new terminal in your project folder (or one level before, as in the previous image) to download `nginx.new.conf` and `nginx.old.conf` as in the examples below. 
+
+To access the new interface in full, you will first need to create a guest user in the admin area (`admin.oae.com`) before reloading the test tenant (`guest.oae.com`). 
 
 
 ### Download the `new` configuration and edit it
