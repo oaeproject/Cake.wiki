@@ -2,6 +2,8 @@
 
 Before working on the new frontend, you will need a few essentials to get started.
 
+Bugs and other issues can be reported in our [issue tracker](https://github.com/oaeproject/Cake/issues) and we're always available to help in our [discord channel](https://discord.gg/CcNnbGk).
+
 ### Choose an IDE
 
 If you're using [Visual Studio Code](https://code.visualstudio.com/) we recommend installing the official extension [Svelte for VS Code](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode) along with several others:
@@ -28,7 +30,7 @@ npm install
 npm run dev
 ```
 
-This will help you check if the frontend is displaying the project homepage. At this stage it won't be possible to access other pages.
+This will help you check if the frontend is displaying the project homepage. At this stage it won't be possible to access other pages since we haven't made a connection with the backend.
 
 ###  Setup Docker
 The recommended way to install docker is to follow the official guide at https://docs.docker.com/engine/installation/. Make sure you have `docker` version `>= 17.x` and `docker-compose` version `>= 1.6.0` before you proceed to cloning the repos. Check your versions by running the following commands:
@@ -61,8 +63,7 @@ echo "127.0.0.1 admin.oae.com" > /etc/hosts
 echo "127.0.0.1 guest.oae.com" > /etc/hosts
 ```
 
-As soon as the container boot, you may go to admin.oae.com (admin interface) or guest.oae.com (test tenant).
-
+As soon as the container boots, you may go to admin.oae.com (admin interface) or guest.oae.com (test tenant).
 
 
 ### Run docker
@@ -114,3 +115,39 @@ docker cp nginx.old.conf oae:/etc/nginx/nginx.conf
 # 2 Reload the nginx service
 docker exec -it oae service nginx restart
 ```
+## Access guest tenant admin area
+Congratulations! 
+
+The OAE frontend should be communicating with the backend at this stage. 
+
+The next step is to switch to the old nginx configuration and open `http://admin.oae.com` on your browser. 
+
+(image)
+
+For testing purposes, use the user/password combo `admin`.
+
+### Create/Edit testing guest user
+
+Create a new testing guest tenant (as shown in the image below) to browse the new frontend.
+
+(image)
+
+Click on the link and go to the old OAE inerface. If the following shows, you're going on the right track.
+
+(image)
+
+### (Optional) Change logo/add auth options
+
+Edit the guest tenant logo (only accepts `.png` and `.jpg` file extensions).
+
+(image)
+
+Add auth options for development purposes.
+
+(image)
+
+
+## Access the new OAE
+Reload nginx to the new configuration, then start the frontend with `npm run` and open `http://guest.oae.com`.
+
+In this stage of development, if you want to navigate to other pages you'll need to add `/{page}` to the link. For example, to open the dashboard, the anchor would be `http://guest.oae.com/dashboard`.
