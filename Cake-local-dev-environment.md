@@ -32,7 +32,7 @@ npm install
 npm run dev
 ```
 
-This will help you check if the frontend is displaying the project homepage. At this stage it won't be possible to access other pages since we haven't made a connection with the backend.
+This will help you check if the frontend is displaying the project homepage. At this stage it won't be possible to access other pages since we still haven't made a connection with the backend.
 
 ###  Setup Docker
 The recommended way to install docker is to follow the official guide at https://docs.docker.com/engine/installation/. Make sure you have `docker` version `>= 17.x` and `docker-compose` version `>= 1.6.0` before you proceed to cloning the repos. Check your versions by running the following commands:
@@ -69,11 +69,10 @@ echo "127.0.0.1 guest.oae.com" > /etc/hosts
 
 First: start container with `docker run --rm -it -P --network host --name=oae ghcr.io/oaeproject/oae-demo:master`
 
-## Instructions on how to reload nginx using the new cake-ready configuration
+## How to reload nginx using the new cake-ready configuration
 
-As soon as the container boots, you may go to admin.oae.com (admin interface) or guest.oae.com (test tenant).
+As soon as the container boots, open a new window to download `nginx.new.conf` and `nginx.old.conf` as in the examples below. To access the new interface in full, you will first need to create a guest user in the admin area (`admin.oae.com`) before reloading the test tenant (`guest.oae.com`). 
 
-For now, open a new window 
 
 ### Download the `new` configuration and edit it
 
@@ -99,7 +98,7 @@ docker cp nginx.new.conf oae:/etc/nginx/nginx.conf
 docker exec -it oae service nginx restart
 ```
 
-## Instructions on how to reload nginx using the old configuration
+## How to reload nginx using the old configuration
 
 ### Download the `old` configuration and edit it
 
@@ -118,6 +117,9 @@ docker cp nginx.old.conf oae:/etc/nginx/nginx.conf
 # 2 Reload the nginx service
 docker exec -it oae service nginx restart
 ```
+
+Once these steps are complete, you may go to `admin.oae.com` (admin interface) or `guest.oae.com` (test tenant). 
+
 ## Access guest tenant admin area
 Congratulations! 
 
@@ -125,30 +127,47 @@ The OAE frontend should be communicating with the backend at this stage.
 
 The next step is to switch to the old nginx configuration and open `http://admin.oae.com` on your browser. 
 
-![Firefox_Screenshot_2022-02-17T15-54-07 414Z](https://user-images.githubusercontent.com/9168624/154522250-d2193c16-b510-4fdc-a3eb-afdb055de57a.png)
+![Firefox_Screenshot_2022-02-17T15-54-07 414Z](https://user-images.githubusercontent.com/9168624/154569003-32398af5-fc43-4b46-a461-0a08bd74263f.png)
 
-For testing purposes, use the user/password combo `administrator`.
+For testing purposes, use the default combo `administrator` as credentials. During a subsequent production phase, change these to ensure a secure connection. 
 
 ### Create/Edit testing guest user
 
-Create a new testing guest tenant (as shown in the image below) to browse the new frontend.
+To browse the new frontend and test newsfeed cards, you will need to create a testing guest tenant. Click on the edit icon next to `guest` (under Alias), as shown in the image below.
 
-(image)
+This is the sequence you need to follow to create a new testing guest user:
 
-Click on the link and go to the old OAE interface. If the following shows, you're going on the right track.
+![Firefox_Screenshot_2022-02-17T15-54-20 192Z](https://user-images.githubusercontent.com/9168624/154571653-d20db1ce-638c-4836-b70b-6e3e9ef5d581.png)
 
-(image)
+![Firefox_Screenshot_2022-02-17T15-54-56 610Z](https://user-images.githubusercontent.com/9168624/154571660-cc264faa-48bc-4259-9f01-4144ecfcf34e.png)
+
+![Firefox_Screenshot_2022-02-17T15-55-10 504Z](https://user-images.githubusercontent.com/9168624/154572016-3504d573-4d93-4437-a380-26149178a7d1.png)
+
+![Firefox_Screenshot_2022-02-17T15-55-34 393Z](https://user-images.githubusercontent.com/9168624/154572226-869a5a84-a261-40b7-a445-722d7e244388.png)
+
+![Firefox_Screenshot_2022-02-17T15-55-48 875Z](https://user-images.githubusercontent.com/9168624/154572232-f679ccae-2afd-44c7-871a-b65b11f17ef8.png)
+
+***
+
+On left side menu, go back to `Tenants` and click on the link `guest.oae.com` to go to the old OAE interface. Alternatively, you can type `guest.oae.com` in your browser.
+
+If the following shows, you're going on the right track.
+
+![Firefox_Screenshot_2022-02-17T15-56-08 849Z](https://user-images.githubusercontent.com/9168624/154573179-678a5ac8-ffc9-4fad-a614-23fd005bd5e8.png)
+
+![Firefox_Screenshot_2022-02-17T15-56-16 221Z](https://user-images.githubusercontent.com/9168624/154573195-4e82bbf6-15a4-4c56-8ca7-ce6dcaecc00b.png)
+
+![Firefox_Screenshot_2022-02-17T15-56-28 125Z](https://user-images.githubusercontent.com/9168624/154573212-c854428d-48c6-4ee8-a365-b3aa7759fdb7.png)
 
 ### (Optional) Change logo/add auth options
 
-Edit the guest tenant logo (only accepts `.png` and `.jpg` file extensions).
+Edit the guest tenant logo by clicking `Skinning` on the left side menu. Careful: the only accepted file extensions are `.png` and `.jpg`.
 
-(image)
+![Firefox_Screenshot_2022-02-17T21-27-22 667Z](https://user-images.githubusercontent.com/9168624/154574101-b44e35bf-96c5-4a85-9f7d-730318bfd774.png)
 
-Add auth options for development purposes.
+To add auth options for development purposes go to `Configuration > OAE Authentication Module`.
 
-(image)
-
+![Firefox_Screenshot_2022-02-17T21-28-15 150Z](https://user-images.githubusercontent.com/9168624/154574107-bd23b538-c168-4b78-96f1-c9340b2a2a1c.png)
 
 ## Access the new OAE
 * Reload nginx to the new configuration..
