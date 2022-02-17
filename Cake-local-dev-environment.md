@@ -173,7 +173,15 @@ To add auth options for development purposes go to `Configuration > OAE Authenti
 
 ## Access the new OAE
 * Reload nginx to the new configuration..
-* .. then start the frontend with `npm run` 
+* .. then start the frontend with `npm run dev` 
 * .. and open `http://guest.oae.com`
 
+You should see the homepage:
+
+![Firefox_Screenshot_2022-02-17T15-58-22 777Z](https://user-images.githubusercontent.com/9168624/154575211-dea0194a-decc-4450-bc71-3e9c598345a7.png)
+
 During this stage of development, if you want to navigate to other pages you'll need to add `/{page}` to the link. For example, to open the dashboard, the anchor would be `http://guest.oae.com/dashboard`.
+
+![Firefox_Screenshot_2022-02-17T15-58-44 420Z](https://user-images.githubusercontent.com/9168624/154575225-daf82900-022e-48ef-9dc1-92a3c88d198b.png)
+
+`Note: If you create activities, they will show in the new interface.`
