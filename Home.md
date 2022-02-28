@@ -6,8 +6,6 @@ Welcome to the Cake wiki!
   * [Colour](Colour)
   * Typography
   * Iconography 
-  * Illustrations
-  * Logo
 * Layout
   * Grid
   * Layers
@@ -15,10 +13,8 @@ Welcome to the Cake wiki!
 * Components
   * Alert
   * Avatar
-  * Badge
-  * Banner
   * Breadcrumb
-  * Button
+  * [Button](Buttons)
   * Card
   * Checkbox
 
